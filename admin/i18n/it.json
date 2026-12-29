@@ -97,5 +97,10 @@
   "webhookOutTab_outboundWebhooks_1_title": "URL",
   "webhookOutTab_outboundWebhooks_2_title": "Eventi (virgola o *)",
   "webhookOutTab_outboundWebhooks_3_title": "Attivo",
-  "webhookOutTab_outboundWebhooks_label": "Webhook"
+  "webhookOutTab_outboundWebhooks_label": "Webhook",
+  "generalTab__supportHdr_text": "Supporta",
+  "generalTab__supportWero_label": "Wero",
+  "generalTab__supportBuyMeACoffee_label": "Buy Me a Coffee",
+  "generalTab__supportPayPal_label": "PayPal",
+  "generalTab__supportText_text": "Se il mio lavoro ti piace, sarei felice di ricevere un piccolo contributo per il mio impegno."
 }

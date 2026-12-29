@@ -97,5 +97,10 @@
   "webhookOutTab_outboundWebhooks_1_title": "URL",
   "webhookOutTab_outboundWebhooks_2_title": "Events (comma or *)",
   "webhookOutTab_outboundWebhooks_3_title": "Enabled",
-  "webhookOutTab_outboundWebhooks_label": "Webhooks"
+  "webhookOutTab_outboundWebhooks_label": "Webhooks",
+  "generalTab__supportHdr_text": "Support",
+  "generalTab__supportWero_label": "Wero",
+  "generalTab__supportBuyMeACoffee_label": "Buy Me a Coffee",
+  "generalTab__supportPayPal_label": "PayPal",
+  "generalTab__supportText_text": "If you like my work, I would appreciate a small contribution towards my time and effort."
 }
