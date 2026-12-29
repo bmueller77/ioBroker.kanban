@@ -127,9 +127,9 @@ If you want to support the development of the adapter:
 
 <table>
   <tr>
-    <td align="center"><a href="https://share.wero-wallet.eu/p/1/c/0LzxYZn5NY"><img src="https://raw.githubusercontent.com/bmueller77/ioBroker.kanban/main/admin/donate-wero.png" width="160" alt="Wero QR code"></a></td>
-    <td align="center"><a href="https://buymeacoffee.com/bmueller77"><img src="https://raw.githubusercontent.com/bmueller77/ioBroker.kanban/main/admin/donate-buymeacoffee.png" width="160" alt="Buy Me a Coffee QR code"></a></td>
-    <td align="center"><a href="https://paypal.me/BjoernMuellerFFM"><img src="https://raw.githubusercontent.com/bmueller77/ioBroker.kanban/main/admin/donate-paypal.png" width="160" alt="PayPal QR code"></a></td>
+    <td align="center"><a href="https://share.wero-wallet.eu/p/1/c/0LzxYZn5NY"><img src="admin/donate-wero.png" width="160" alt="Wero QR code"></a></td>
+    <td align="center"><a href="https://buymeacoffee.com/bmueller77"><img src="admin/donate-buymeacoffee.png" width="160" alt="Buy Me a Coffee QR code"></a></td>
+    <td align="center"><a href="https://paypal.me/BjoernMuellerFFM"><img src="admin/donate-paypal.png" width="160" alt="PayPal QR code"></a></td>
   </tr>
   <tr>
     <td align="center"><a href="https://share.wero-wallet.eu/p/1/c/0LzxYZn5NY">Wero</a></td>
