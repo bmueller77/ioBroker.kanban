@@ -123,7 +123,7 @@ Details: [Security & access control](docs/en/README.md#security--access-control)
 
 ## Support
 
-If you want to support the development of the adapter:
+If you like my work, I would appreciate a small contribution towards my time and effort.
 
 <p align="center">
   <a href="https://share.wero-wallet.eu/p/1/c/0LzxYZn5NY"><img src="docs/img/support-wero.png" height="200" alt="Wero"></a>&nbsp;&nbsp;&nbsp;&nbsp;

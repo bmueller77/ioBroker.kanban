@@ -101,5 +101,6 @@
   "generalTab__supportHdr_text": "支持",
   "generalTab__supportWero_label": "Wero",
   "generalTab__supportBuyMeACoffee_label": "Buy Me a Coffee",
-  "generalTab__supportPayPal_label": "PayPal"
+  "generalTab__supportPayPal_label": "PayPal",
+  "generalTab__supportText_text": "如果您喜欢我的作品，欢迎为我的付出提供一点小小的支持。"
 }

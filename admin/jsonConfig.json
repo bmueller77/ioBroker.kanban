@@ -16,6 +16,15 @@
           "lg": 12,
           "xl": 12
         },
+        "_supportText": {
+          "type": "staticText",
+          "text": "generalTab__supportText_text",
+          "xs": 12,
+          "sm": 12,
+          "md": 12,
+          "lg": 12,
+          "xl": 12
+        },
         "_supportWeroQr": {
           "type": "staticImage",
           "src": "donate-wero.png",
