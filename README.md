@@ -126,12 +126,9 @@ Details: [Security & access control](docs/en/README.md#security--access-control)
 If you want to support the development of the adapter:
 
 <p align="center">
-  <a href="https://share.wero-wallet.eu/p/1/c/0LzxYZn5NY"><img src="admin/donate-wero.png" width="160" alt="Wero QR code"></a>&nbsp;&nbsp;&nbsp;&nbsp;
-  <a href="https://buymeacoffee.com/bmueller77"><img src="admin/donate-buymeacoffee.png" width="160" alt="Buy Me a Coffee QR code"></a>&nbsp;&nbsp;&nbsp;&nbsp;
-  <a href="https://paypal.me/BjoernMuellerFFM"><img src="admin/donate-paypal.png" width="160" alt="PayPal QR code"></a>
-</p>
-<p align="center">
-  <a href="https://share.wero-wallet.eu/p/1/c/0LzxYZn5NY">Wero</a> | <a href="https://buymeacoffee.com/bmueller77">Buy Me a Coffee</a> | <a href="https://paypal.me/BjoernMuellerFFM">PayPal</a>
+  <a href="https://share.wero-wallet.eu/p/1/c/0LzxYZn5NY"><img src="docs/img/support-wero.png" height="200" alt="Wero"></a>&nbsp;&nbsp;&nbsp;&nbsp;
+  <a href="https://buymeacoffee.com/bmueller77"><img src="docs/img/support-buymeacoffee.png" height="200" alt="Buy Me a Coffee"></a>&nbsp;&nbsp;&nbsp;&nbsp;
+  <a href="https://paypal.me/BjoernMuellerFFM"><img src="docs/img/support-paypal.png" height="200" alt="PayPal"></a>
 </p>
 
 ## Changelog
