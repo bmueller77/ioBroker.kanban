@@ -1,7 +1,7 @@
 {
   "common": {
     "name": "kanban",
-    "version": "0.4.1",
+    "version": "0.4.2",
     "titleLang": {
       "en": "Kanban Board",
       "de": "Kanban Board",
@@ -74,6 +74,19 @@
       "license": "MIT"
     },
     "news": {
+      "0.4.2": {
+        "en": "- Dependencies updated: express 5.3.0 and ws 8.23.4, both with security fixes",
+        "de": "- Abhängigkeiten aktualisiert: express 5.3.0 und ws 8.23.4, beide mit Sicherheitskorrekturen",
+        "ru": "- Обновлены зависимости: express 5.3.0 и ws 8.23.4, обе с исправлениями безопасности",
+        "pt": "- Dependências atualizadas: express 5.3.0 e ws 8.23.4, ambas com correções de segurança",
+        "nl": "- Afhankelijkheden bijgewerkt: express 5.3.0 en ws 8.23.4, beide met beveiligingsoplossingen",
+        "fr": "- Dépendances mises à jour : express 5.3.0 et ws 8.23.4, toutes deux avec des correctifs de sécurité",
+        "it": "- Dipendenze aggiornate: express 5.3.0 e ws 8.23.4, entrambe con correzioni di sicurezza",
+        "es": "- Dependencias actualizadas: express 5.3.0 y ws 8.23.4, ambas con correcciones de seguridad",
+        "pl": "- Zaktualizowano zależności: express 5.3.0 i ws 8.23.4, obie z poprawkami bezpieczeństwa",
+        "uk": "- Оновлено залежності: express 5.3.0 і ws 8.23.4, обидві з виправленнями безпеки",
+        "zh-cn": "- 更新依赖项：express 5.3.0 和 ws 8.23.4，均包含安全修复"
+      },
       "0.4.1": {
         "de": "- Ziehen auf Touchscreens startet zuverlässig, die Landezonen erscheinen\n- Eine offene Seite lädt nach einem Update den neuen Code von selbst\n- Die Startseite ist englisch, bis die Übersetzung greift\n- Das Menü der Kopfzahlen bleibt beim Umschalten offen\n- Der Hinweis im Reiter \"Vorlagen\" nennt den Stift zum Bearbeiten",
         "en": "- Dragging on touch screens starts reliably and shows the drop zones\n- An open page loads new code by itself after an update\n- The start page is English until the translation takes over\n- The header counts menu stays open while ticking\n- The hint in the \"Templates\" tab mentions the pencil for editing",
@@ -100,19 +113,19 @@
         "uk": "- Шаблони карток: зберегти картку як шаблон через \"Керування\" і заповнювати з нього нові картки\n- Шаблони в налаштуваннях дошки можна сортувати, перейменовувати, редагувати, видаляти й переносити файлом між дошками та екземплярами\n- Скрипти та вебхуки: \"addCard\" приймає шаблон\n- Повідомлення з відкритих діалогів тепер видно, і їх можна закрити",
         "zh-cn": "- 卡片模板：通过\"管理\"将卡片保存为模板，并用它填充新卡片\n- 在看板设置中对模板排序、重命名、编辑和删除，并以文件形式在看板和实例之间交换\n- 脚本和 Webhook：\"addCard\" 可使用模板\n- 来自打开对话框的消息现在可见，并且可以关闭"
       },
-        "0.3.8": {
-            "de": "- Landezonen beim Ziehen auf Telefonen und Tablets wieder da (Fehler seit 0.3.5)\n- Neuer Schalter im Teilen-Dialog zeigt sie dauerhaft an\n- Benutzernamen werden fuer die Objekt-IDs bereinigt, bestehende Instanzen beim Start umgestellt\n- Die Dateien der Oberflaeche werden nicht mehr zwischengespeichert",
-            "en": "- Drop zones while dragging are back on phones and tablets (broken since 0.3.5)\n- A new switch in the share dialog shows them permanently\n- User names are sanitized for object IDs, existing instances are migrated on startup\n- The web interface files are no longer cached",
-            "ru": "- Зоны переноса снова работают на телефонах и планшетах (ошибка с 0.3.5)\n- Новый переключатель в диалоге обмена показывает их постоянно\n- Имена пользователей очищаются для ID объектов, существующие экземпляры переносятся при запуске\n- Файлы интерфейса больше не кешируются",
-            "pt": "- As zonas de destino ao arrastar voltaram em telefones e tablets (erro desde 0.3.5)\n- Um novo interruptor no diálogo de partilha mostra-as permanentemente\n- Os nomes de utilizador são limpos para os IDs de objeto, instâncias existentes são migradas no arranque\n- Os ficheiros da interface já não são colocados em cache",
-            "nl": "- Doelzones tijdens het slepen zijn terug op telefoons en tablets (fout sinds 0.3.5)\n- Een nieuwe schakelaar in het deelvenster toont ze permanent\n- Gebruikersnamen worden opgeschoond voor de object-ID's, bestaande instanties worden bij het starten omgezet\n- De bestanden van de interface worden niet meer gecachet",
-            "fr": "- Les zones de dépôt pendant le glissement sont de retour sur téléphones et tablettes (erreur depuis 0.3.5)\n- Un nouvel interrupteur dans la boîte de partage les affiche en permanence\n- Les noms d'utilisateur sont nettoyés pour les ID d'objet, les instances existantes sont migrées au démarrage\n- Les fichiers de l'interface ne sont plus mis en cache",
-            "it": "- Le zone di rilascio durante il trascinamento sono tornate su telefoni e tablet (errore dalla 0.3.5)\n- Un nuovo interruttore nella finestra di condivisione le mostra in permanenza\n- I nomi utente vengono ripuliti per gli ID degli oggetti, le istanze esistenti vengono migrate all'avvio\n- I file dell'interfaccia non vengono più messi in cache",
-            "es": "- Las zonas de destino al arrastrar vuelven en teléfonos y tabletas (error desde 0.3.5)\n- Un nuevo interruptor en el diálogo de compartir las muestra de forma permanente\n- Los nombres de usuario se depuran para los ID de objeto, las instancias existentes se migran al arrancar\n- Los archivos de la interfaz ya no se almacenan en caché",
-            "pl": "- Strefy upuszczania podczas przeciągania wróciły na telefonach i tabletach (błąd od 0.3.5)\n- Nowy przełącznik w oknie udostępniania pokazuje je na stałe\n- Nazwy użytkowników są oczyszczane dla identyfikatorów obiektów, istniejące instancje są migrowane przy starcie\n- Pliki interfejsu nie są już buforowane",
-            "uk": "- Зони перетягування знову працюють на телефонах і планшетах (помилка з 0.3.5)\n- Новий переключач у діалозі поширення показує їх постійно\n- Імена користувачів очищаються для ID об’єктів, наявні екземпляри переносяться при запуску\n- Файли інтерфейсу більше не кешуються",
-            "zh-cn": "- 拖动时的放置区在手机和平板上恢复（0.3.5 起的错误）\n- 分享对话框中新增开关，可始终显示\n- 用户名在用作对象 ID 前会被清理，现有实例在启动时迁移\n- 界面文件不再缓存"
-        },
+      "0.3.8": {
+        "de": "- Landezonen beim Ziehen auf Telefonen und Tablets wieder da (Fehler seit 0.3.5)\n- Neuer Schalter im Teilen-Dialog zeigt sie dauerhaft an\n- Benutzernamen werden fuer die Objekt-IDs bereinigt, bestehende Instanzen beim Start umgestellt\n- Die Dateien der Oberflaeche werden nicht mehr zwischengespeichert",
+        "en": "- Drop zones while dragging are back on phones and tablets (broken since 0.3.5)\n- A new switch in the share dialog shows them permanently\n- User names are sanitized for object IDs, existing instances are migrated on startup\n- The web interface files are no longer cached",
+        "ru": "- Зоны переноса снова работают на телефонах и планшетах (ошибка с 0.3.5)\n- Новый переключатель в диалоге обмена показывает их постоянно\n- Имена пользователей очищаются для ID объектов, существующие экземпляры переносятся при запуске\n- Файлы интерфейса больше не кешируются",
+        "pt": "- As zonas de destino ao arrastar voltaram em telefones e tablets (erro desde 0.3.5)\n- Um novo interruptor no diálogo de partilha mostra-as permanentemente\n- Os nomes de utilizador são limpos para os IDs de objeto, instâncias existentes são migradas no arranque\n- Os ficheiros da interface já não são colocados em cache",
+        "nl": "- Doelzones tijdens het slepen zijn terug op telefoons en tablets (fout sinds 0.3.5)\n- Een nieuwe schakelaar in het deelvenster toont ze permanent\n- Gebruikersnamen worden opgeschoond voor de object-ID's, bestaande instanties worden bij het starten omgezet\n- De bestanden van de interface worden niet meer gecachet",
+        "fr": "- Les zones de dépôt pendant le glissement sont de retour sur téléphones et tablettes (erreur depuis 0.3.5)\n- Un nouvel interrupteur dans la boîte de partage les affiche en permanence\n- Les noms d'utilisateur sont nettoyés pour les ID d'objet, les instances existantes sont migrées au démarrage\n- Les fichiers de l'interface ne sont plus mis en cache",
+        "it": "- Le zone di rilascio durante il trascinamento sono tornate su telefoni e tablet (errore dalla 0.3.5)\n- Un nuovo interruttore nella finestra di condivisione le mostra in permanenza\n- I nomi utente vengono ripuliti per gli ID degli oggetti, le istanze esistenti vengono migrate all'avvio\n- I file dell'interfaccia non vengono più messi in cache",
+        "es": "- Las zonas de destino al arrastrar vuelven en teléfonos y tabletas (error desde 0.3.5)\n- Un nuevo interruptor en el diálogo de compartir las muestra de forma permanente\n- Los nombres de usuario se depuran para los ID de objeto, las instancias existentes se migran al arrancar\n- Los archivos de la interfaz ya no se almacenan en caché",
+        "pl": "- Strefy upuszczania podczas przeciągania wróciły na telefonach i tabletach (błąd od 0.3.5)\n- Nowy przełącznik w oknie udostępniania pokazuje je na stałe\n- Nazwy użytkowników są oczyszczane dla identyfikatorów obiektów, istniejące instancje są migrowane przy starcie\n- Pliki interfejsu nie są już buforowane",
+        "uk": "- Зони перетягування знову працюють на телефонах і планшетах (помилка з 0.3.5)\n- Новий переключач у діалозі поширення показує їх постійно\n- Імена користувачів очищаються для ID об’єктів, наявні екземпляри переносяться при запуску\n- Файли інтерфейсу більше не кешуються",
+        "zh-cn": "- 拖动时的放置区在手机和平板上恢复（0.3.5 起的错误）\n- 分享对话框中新增开关，可始终显示\n- 用户名在用作对象 ID 前会被清理，现有实例在启动时迁移\n- 界面文件不再缓存"
+      },
       "0.3.7": {
         "de": "- Sechs weitere deutsche Meldungen auf Englisch, gefunden über eine Wortliste statt über ein Muster\n- Gedankenstriche und typografische Anführungszeichen aus den Sprachdateien mit lateinischer Schrift",
         "en": "- Six more German messages in English, found with a word list instead of a pattern\n- Dashes and typographic quotes removed from the language files in Latin script",
@@ -151,19 +164,6 @@
         "pl": "- Przeciąganie kart palcem znów działa na tablecie\n- Tablica przewija się podczas przeciągania do krawędzi, a pasek wywołujący przewijanie jest szerszy\n- Pasek z kolumnami docelowymi pojawia się teraz także na tabletach, gdy kolumny nie mieszczą się na ekranie\n- Kosz jest w tym pasku dostępny tylko wtedy, gdy jego kolumna jest widoczna",
         "uk": "- Перетягування карток пальцем на планшеті знову працює\n- Дошка прокручується під час перетягування до краю, а смуга, що це запускає, стала ширшою\n- Панель із цільовими стовпцями тепер з'являється й на планшетах, коли стовпці не вміщуються на екрані\n- Кошик пропонується на цій панелі лише тоді, коли його стовпець показано",
         "zh-cn": "- 在平板上用手指拖动卡片的功能恢复正常\n- 将卡片拖到边缘时看板会随之滚动，触发滚动的区域也更宽了\n- 当列无法全部显示时，目标列条现在也会在平板上出现\n- 只有在回收站列可见时，该条中才会提供回收站"
-      },
-      "0.3.4": {
-        "de": "- Copyright-Zeile in LICENSE und Autoreneintrag in io-package.json tragen jetzt eine E-Mail-Adresse",
-        "en": "- The copyright line in LICENSE and the author entry in io-package.json now carry an e-mail address",
-        "ru": "- Строка авторского права в LICENSE и запись автора в io-package.json теперь содержат адрес электронной почты",
-        "pt": "- A linha de direitos de autor em LICENSE e a entrada do autor em io-package.json incluem agora um endereço de e-mail",
-        "nl": "- De copyrightregel in LICENSE en de auteursvermelding in io-package.json bevatten nu een e-mailadres",
-        "fr": "- La ligne de copyright dans LICENSE et la mention d'auteur dans io-package.json comportent désormais une adresse e-mail",
-        "it": "- La riga di copyright in LICENSE e la voce autore in io-package.json contengono ora un indirizzo e-mail",
-        "es": "- La línea de copyright en LICENSE y la entrada de autor en io-package.json incluyen ahora una dirección de correo electrónico",
-        "pl": "- Wiersz praw autorskich w LICENSE oraz wpis autora w io-package.json zawierają teraz adres e-mail",
-        "uk": "- Рядок авторського права в LICENSE та запис автора в io-package.json тепер містять адресу електронної пошти",
-        "zh-cn": "- LICENSE 中的版权行和 io-package.json 中的作者条目现在都带有电子邮件地址"
       }
     },
     "globalDependencies": [

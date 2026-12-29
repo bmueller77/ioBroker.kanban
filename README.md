@@ -125,6 +125,9 @@ Details: [Security & access control](docs/en/README.md#security--access-control)
 
 <!-- Der Platzhalter bleibt stehen. release-script trägt hier die
      nächste Version ein und ersetzt die Überschrift. -->
+### 0.4.2 (2026-12-29)
+* (bmueller77) Dependencies updated: express 5.3.0 and ws 8.23.4. Both releases fix denial-of-service vulnerabilities, express through its newer qs and proxy-addr, ws in decompression and buffering
+
 ### 0.4.1 (2026-10-31)
 * (bmueller77) **Dragging on a touch screen starts reliably, and the drop zones appear.** Holding a card still before moving it was often enough to break the drag. After the hold time the board waits for the first movement, and about half a second later an Android WebView took over the long press for its own drag and drop and cancelled the touch. The drag never started, so there were no drop zones either; clearing the site data only seemed to help. On devices with a touch screen the board now uses its own drag emulation instead of native drag and drop. Mouse-only devices are unchanged
 * (bmueller77) **An open page loads new code by itself after an update.** A kiosk tablet keeps the board open for days and kept running the code it had loaded last. The adapter now tells every connected page which version of the web interface it serves, and the page reloads when that differs. An open dialog is waited for, so nothing typed is lost
