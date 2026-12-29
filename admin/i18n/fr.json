@@ -97,5 +97,9 @@
   "webhookOutTab_outboundWebhooks_1_title": "URL",
   "webhookOutTab_outboundWebhooks_2_title": "Événements (virgule ou *)",
   "webhookOutTab_outboundWebhooks_3_title": "Actif",
-  "webhookOutTab_outboundWebhooks_label": "Webhooks"
+  "webhookOutTab_outboundWebhooks_label": "Webhooks",
+  "generalTab__supportHdr_text": "Soutenir",
+  "generalTab__supportWero_label": "Wero",
+  "generalTab__supportBuyMeACoffee_label": "Buy Me a Coffee",
+  "generalTab__supportPayPal_label": "PayPal"
 }

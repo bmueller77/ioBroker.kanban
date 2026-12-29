@@ -6,6 +6,100 @@
       "type": "panel",
       "label": "generalTab_label",
       "items": {
+        "_supportHdr": {
+          "type": "header",
+          "size": 5,
+          "text": "generalTab__supportHdr_text",
+          "xs": 12,
+          "sm": 12,
+          "md": 12,
+          "lg": 12,
+          "xl": 12
+        },
+        "_supportWeroQr": {
+          "type": "staticImage",
+          "src": "donate-wero.png",
+          "href": "https://share.wero-wallet.eu/p/1/c/0LzxYZn5NY",
+          "style": {
+            "width": 160,
+            "height": 160
+          },
+          "xs": 12,
+          "sm": 4,
+          "md": 4,
+          "lg": 4,
+          "xl": 4
+        },
+        "_supportBuyMeACoffeeQr": {
+          "type": "staticImage",
+          "src": "donate-buymeacoffee.png",
+          "href": "https://buymeacoffee.com/bmueller77",
+          "style": {
+            "width": 160,
+            "height": 160
+          },
+          "xs": 12,
+          "sm": 4,
+          "md": 4,
+          "lg": 4,
+          "xl": 4
+        },
+        "_supportPayPalQr": {
+          "type": "staticImage",
+          "src": "donate-paypal.png",
+          "href": "https://paypal.me/BjoernMuellerFFM",
+          "style": {
+            "width": 160,
+            "height": 160
+          },
+          "xs": 12,
+          "sm": 4,
+          "md": 4,
+          "lg": 4,
+          "xl": 4
+        },
+        "_supportWeroLink": {
+          "type": "staticLink",
+          "label": "generalTab__supportWero_label",
+          "href": "https://share.wero-wallet.eu/p/1/c/0LzxYZn5NY",
+          "target": "_blank",
+          "button": true,
+          "variant": "outlined",
+          "xs": 12,
+          "sm": 4,
+          "md": 4,
+          "lg": 4,
+          "xl": 4
+        },
+        "_supportBuyMeACoffeeLink": {
+          "type": "staticLink",
+          "label": "generalTab__supportBuyMeACoffee_label",
+          "href": "https://buymeacoffee.com/bmueller77",
+          "target": "_blank",
+          "button": true,
+          "variant": "outlined",
+          "xs": 12,
+          "sm": 4,
+          "md": 4,
+          "lg": 4,
+          "xl": 4
+        },
+        "_supportPayPalLink": {
+          "type": "staticLink",
+          "label": "generalTab__supportPayPal_label",
+          "href": "https://paypal.me/BjoernMuellerFFM",
+          "target": "_blank",
+          "button": true,
+          "variant": "outlined",
+          "xs": 12,
+          "sm": 4,
+          "md": 4,
+          "lg": 4,
+          "xl": 4
+        },
+        "_supportDivider": {
+          "type": "divider"
+        },
         "port": {
           "type": "number",
           "min": 1,

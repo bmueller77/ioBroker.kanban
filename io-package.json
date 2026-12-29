@@ -75,17 +75,17 @@
     },
     "news": {
       "0.4.2": {
-        "en": "- Dependencies updated: express 5.3.0 and ws 8.23.4, both with security fixes",
-        "de": "- Abhängigkeiten aktualisiert: express 5.3.0 und ws 8.23.4, beide mit Sicherheitskorrekturen",
-        "ru": "- Обновлены зависимости: express 5.3.0 и ws 8.23.4, обе с исправлениями безопасности",
-        "pt": "- Dependências atualizadas: express 5.3.0 e ws 8.23.4, ambas com correções de segurança",
-        "nl": "- Afhankelijkheden bijgewerkt: express 5.3.0 en ws 8.23.4, beide met beveiligingsoplossingen",
-        "fr": "- Dépendances mises à jour : express 5.3.0 et ws 8.23.4, toutes deux avec des correctifs de sécurité",
-        "it": "- Dipendenze aggiornate: express 5.3.0 e ws 8.23.4, entrambe con correzioni di sicurezza",
-        "es": "- Dependencias actualizadas: express 5.3.0 y ws 8.23.4, ambas con correcciones de seguridad",
-        "pl": "- Zaktualizowano zależności: express 5.3.0 i ws 8.23.4, obie z poprawkami bezpieczeństwa",
-        "uk": "- Оновлено залежності: express 5.3.0 і ws 8.23.4, обидві з виправленнями безпеки",
-        "zh-cn": "- 更新依赖项：express 5.3.0 和 ws 8.23.4，均包含安全修复"
+        "en": "- Dependencies updated: express 5.3.0 and ws 8.23.4, both with security fixes\n- In the instance settings, \"General\" now has a \"Support\" section with Wero, Buy Me a Coffee and PayPal",
+        "de": "- Abhängigkeiten aktualisiert: express 5.3.0 und ws 8.23.4, beide mit Sicherheitskorrekturen\n- In den Instanzeinstellungen gibt es unter \"Allgemein\" einen Abschnitt \"Unterstützen\" mit Wero, Buy Me a Coffee und PayPal",
+        "ru": "- Обновлены зависимости: express 5.3.0 и ws 8.23.4, обе с исправлениями безопасности\n- В настройках экземпляра на вкладке \"Общие\" появился раздел \"Поддержать\" с Wero, Buy Me a Coffee и PayPal",
+        "pt": "- Dependências atualizadas: express 5.3.0 e ws 8.23.4, ambas com correções de segurança\n- Nas definições da instância, \"Geral\" tem agora uma secção \"Apoiar\" com Wero, Buy Me a Coffee e PayPal",
+        "nl": "- Afhankelijkheden bijgewerkt: express 5.3.0 en ws 8.23.4, beide met beveiligingsoplossingen\n- In de instantie-instellingen heeft \"Algemeen\" nu een sectie \"Ondersteunen\" met Wero, Buy Me a Coffee en PayPal",
+        "fr": "- Dépendances mises à jour : express 5.3.0 et ws 8.23.4, toutes deux avec des correctifs de sécurité\n- Dans les paramètres de l'instance, \"Général\" comporte une section \"Soutenir\" avec Wero, Buy Me a Coffee et PayPal",
+        "it": "- Dipendenze aggiornate: express 5.3.0 e ws 8.23.4, entrambe con correzioni di sicurezza\n- Nelle impostazioni dell'istanza, \"Generale\" ha ora una sezione \"Supporta\" con Wero, Buy Me a Coffee e PayPal",
+        "es": "- Dependencias actualizadas: express 5.3.0 y ws 8.23.4, ambas con correcciones de seguridad\n- En la configuración de la instancia, \"General\" tiene ahora una sección \"Apoyar\" con Wero, Buy Me a Coffee y PayPal",
+        "pl": "- Zaktualizowano zależności: express 5.3.0 i ws 8.23.4, obie z poprawkami bezpieczeństwa\n- W ustawieniach instancji zakładka \"Ogólne\" ma teraz sekcję \"Wesprzyj\" z Wero, Buy Me a Coffee i PayPal",
+        "uk": "- Оновлено залежності: express 5.3.0 і ws 8.23.4, обидві з виправленнями безпеки\n- У налаштуваннях екземпляра на вкладці \"Загальні\" з'явився розділ \"Підтримати\" з Wero, Buy Me a Coffee і PayPal",
+        "zh-cn": "- 更新依赖项：express 5.3.0 和 ws 8.23.4，均包含安全修复\n- 实例设置的\"常规\"中新增\"支持\"部分，包含 Wero、Buy Me a Coffee 和 PayPal"
       },
       "0.4.1": {
         "de": "- Ziehen auf Touchscreens startet zuverlässig, die Landezonen erscheinen\n- Eine offene Seite lädt nach einem Update den neuen Code von selbst\n- Die Startseite ist englisch, bis die Übersetzung greift\n- Das Menü der Kopfzahlen bleibt beim Umschalten offen\n- Der Hinweis im Reiter \"Vorlagen\" nennt den Stift zum Bearbeiten",

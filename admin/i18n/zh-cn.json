@@ -97,5 +97,9 @@
   "webhookOutTab_outboundWebhooks_1_title": "URL",
   "webhookOutTab_outboundWebhooks_2_title": "事件（逗号分隔或 *）",
   "webhookOutTab_outboundWebhooks_3_title": "启用",
-  "webhookOutTab_outboundWebhooks_label": "Webhook"
+  "webhookOutTab_outboundWebhooks_label": "Webhook",
+  "generalTab__supportHdr_text": "支持",
+  "generalTab__supportWero_label": "Wero",
+  "generalTab__supportBuyMeACoffee_label": "Buy Me a Coffee",
+  "generalTab__supportPayPal_label": "PayPal"
 }

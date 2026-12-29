@@ -121,12 +121,30 @@ Details: [Security & access control](docs/en/README.md#security--access-control)
 - For e-mail notifications: a configured `iobroker.email` instance
 - Optional: `iobroker.feiertage` for region-accurate public-holiday calculation of the working-day recurrences
 
+## Support
+
+If you want to support the development of the adapter:
+
+<table>
+  <tr>
+    <td align="center"><a href="https://share.wero-wallet.eu/p/1/c/0LzxYZn5NY"><img src="https://raw.githubusercontent.com/bmueller77/ioBroker.kanban/main/admin/donate-wero.png" width="160" alt="Wero QR code"></a></td>
+    <td align="center"><a href="https://buymeacoffee.com/bmueller77"><img src="https://raw.githubusercontent.com/bmueller77/ioBroker.kanban/main/admin/donate-buymeacoffee.png" width="160" alt="Buy Me a Coffee QR code"></a></td>
+    <td align="center"><a href="https://paypal.me/BjoernMuellerFFM"><img src="https://raw.githubusercontent.com/bmueller77/ioBroker.kanban/main/admin/donate-paypal.png" width="160" alt="PayPal QR code"></a></td>
+  </tr>
+  <tr>
+    <td align="center"><a href="https://share.wero-wallet.eu/p/1/c/0LzxYZn5NY">Wero</a></td>
+    <td align="center"><a href="https://buymeacoffee.com/bmueller77">Buy Me a Coffee</a></td>
+    <td align="center"><a href="https://paypal.me/BjoernMuellerFFM">PayPal</a></td>
+  </tr>
+</table>
+
 ## Changelog
 
 <!-- Der Platzhalter bleibt stehen. release-script trägt hier die
      nächste Version ein und ersetzt die Überschrift. -->
 ### 0.4.2 (2026-12-29)
 * (bmueller77) Dependencies updated: express 5.3.0 and ws 8.23.4. Both releases fix denial-of-service vulnerabilities, express through its newer qs and proxy-addr, ws in decompression and buffering
+* (bmueller77) The "General" tab of the instance settings has a "Support" section with links and QR codes for Wero, Buy Me a Coffee and PayPal. The same is in this README
 
 ### 0.4.1 (2026-10-31)
 * (bmueller77) **Dragging on a touch screen starts reliably, and the drop zones appear.** Holding a card still before moving it was often enough to break the drag. After the hold time the board waits for the first movement, and about half a second later an Android WebView took over the long press for its own drag and drop and cancelled the touch. The drag never started, so there were no drop zones either; clearing the site data only seemed to help. On devices with a touch screen the board now uses its own drag emulation instead of native drag and drop. Mouse-only devices are unchanged

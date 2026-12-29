@@ -97,5 +97,9 @@
   "webhookOutTab_outboundWebhooks_1_title": "URL",
   "webhookOutTab_outboundWebhooks_2_title": "Gebeurtenissen (komma of *)",
   "webhookOutTab_outboundWebhooks_3_title": "Actief",
-  "webhookOutTab_outboundWebhooks_label": "Webhooks"
+  "webhookOutTab_outboundWebhooks_label": "Webhooks",
+  "generalTab__supportHdr_text": "Ondersteunen",
+  "generalTab__supportWero_label": "Wero",
+  "generalTab__supportBuyMeACoffee_label": "Buy Me a Coffee",
+  "generalTab__supportPayPal_label": "PayPal"
 }
